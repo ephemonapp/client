@@ -5,7 +5,6 @@
         "lib": ["ESNext", "DOM", "DOM.Iterable"],
         "moduleResolution": "bundler",
         "skipLibCheck": true,
-        "baseUrl": ".",
         "paths": {
             "@ephemon/core": ["../ephemon-core/src"]
         },
