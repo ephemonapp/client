@@ -19,6 +19,8 @@ jobs:
           node-version: 24
       - name: Install dependencies
         run: npm ci
+      - name: Build core bundle and declarations
+        run: npm run publish --workspace=@ephemon/core
       - name: Build bundle
         run: npm run publish --workspace=@ephemon/app
       - name: Run tests and generate coverage

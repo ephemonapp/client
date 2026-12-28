@@ -4,9 +4,10 @@
         "module": "esnext",
         "esModuleInterop": true,
         "strict": true,
-        "moduleResolution": "node",
-        "ignoreDeprecations": "6.0",
+        "moduleResolution": "bundler",
         "noUncheckedSideEffectImports": false,
-        "types": ["node"]
+        "types": [
+            "node"
+        ]
     }
 }
