@@ -2,8 +2,18 @@
     "extends": "./tsconfig.json",
     "compilerOptions": {
         "noEmit": true,
-        "types": ["vitest/globals", "node"]
+        "types": [
+            "vitest/globals",
+            "node"
+        ]
     },
-    "include": ["src", "__tests__", "__mocks__"],
-    "exclude": ["dist", "node_modules"]
+    "include": [
+        "src",
+        "__tests__",
+        "__mocks__"
+    ],
+    "exclude": [
+        "dist",
+        "node_modules"
+    ]
 }

@@ -6,6 +6,8 @@
         "strict": true,
         "moduleResolution": "bundler",
         "noUncheckedSideEffectImports": false,
-        "types": ["node"]
+        "types": [
+            "node"
+        ]
     }
 }
